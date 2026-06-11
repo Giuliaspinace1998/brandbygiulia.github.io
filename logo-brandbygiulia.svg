@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 130" width="480" height="130" role="img">
+  <title>Brand by Giulia — Logo</title>
+  <desc>Logo Brand by Giulia con monogramma G e wordmark in corsivo centrato</desc>
+
+  <rect width="480" height="130" fill="#ffffff"/>
+
+  <!-- Monogramma G -->
+  <rect x="28" y="25" width="64" height="64" fill="none" stroke="#c4607a" stroke-width="1"/>
+  <text x="60" y="72" font-family="Georgia, serif" font-size="38" font-style="italic" font-weight="400" fill="#c4607a" text-anchor="middle">G</text>
+
+  <!-- Separatore verticale -->
+  <line x1="112" y1="22" x2="112" y2="92" stroke="#dbb8bf" stroke-width="0.5"/>
+
+  <!-- Lineette e BRAND BY centrato -->
+  <line x1="140" y1="44" x2="162" y2="44" stroke="#c4607a" stroke-width="1"/>
+  <text x="203" y="48" font-family="Arial, sans-serif" font-size="9.5" font-weight="500" letter-spacing="4.5" fill="#3d1a22" text-anchor="middle" dominant-baseline="middle">BRAND BY</text>
+  <line x1="244" y1="44" x2="266" y2="44" stroke="#c4607a" stroke-width="1"/>
+
+  <!-- Giulia centrato sotto Brand by -->
+  <text x="203" y="88" font-family="Georgia, serif" font-size="46" font-style="italic" font-weight="400" fill="#3d1a22" text-anchor="middle">Giulia</text>
+
+  <!-- Tagline centrata -->
+  <text x="203" y="108" font-family="Arial, sans-serif" font-size="8" letter-spacing="4" fill="#c4907a" text-anchor="middle">BRAND &amp; COMMUNICATIONS</text>
+</svg>

@@ -1,0 +1,699 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Brand by Giulia — Brand & Communications Consultant</title>
+  <meta name="description" content="Consulente di brand, PR e comunicazione digitale. Aiuto aziende e professionisti a costruire un'identità riconoscibile e autentica." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;1,400;1,500&family=Inter:wght@300;400;500&display=swap" rel="stylesheet" />
+  <style>
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+    :root {
+      --rosa: #c4607a;
+      --rosa-dark: #a84d65;
+      --rosa-nude: #fdf0f2;
+      --rosa-mid: #f0d5da;
+      --rosa-border: #ecdde0;
+      --brown-dark: #3d1a22;
+      --brown-mid: #7a4a55;
+      --brown-light: #9a6070;
+      --brown-faint: #b08090;
+      --white: #ffffff;
+      --font-display: 'Cormorant Garamond', Georgia, serif;
+      --font-body: 'Inter', system-ui, sans-serif;
+    }
+
+    html { scroll-behavior: smooth; }
+
+    body {
+      font-family: var(--font-body);
+      background: var(--white);
+      color: var(--brown-dark);
+      font-size: 15px;
+      line-height: 1.7;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    /* ── NAV ── */
+    nav {
+      position: sticky;
+      top: 0;
+      z-index: 100;
+      background: rgba(255,255,255,0.96);
+      backdrop-filter: blur(8px);
+      border-bottom: 0.5px solid var(--rosa-border);
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 14px 48px;
+    }
+
+    .nav-logo svg { height: 44px; width: auto; display: block; }
+
+    .nav-links {
+      display: flex;
+      gap: 32px;
+      list-style: none;
+    }
+
+    .nav-links a {
+      font-size: 12px;
+      color: var(--brown-light);
+      text-decoration: none;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      transition: color 0.2s;
+    }
+
+    .nav-links a:hover { color: var(--rosa); }
+
+    .nav-cta {
+      background: var(--rosa) !important;
+      color: var(--white) !important;
+      padding: 8px 20px;
+      border-radius: 2px;
+    }
+
+    .nav-cta:hover { background: var(--rosa-dark) !important; }
+
+    /* ── HERO ── */
+    .hero {
+      background: var(--rosa-nude);
+      padding: 100px 48px 90px;
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 64px;
+      align-items: center;
+      min-height: 90vh;
+    }
+
+    .hero-eyebrow {
+      font-size: 11px;
+      letter-spacing: 0.2em;
+      text-transform: uppercase;
+      color: var(--rosa);
+      margin-bottom: 20px;
+    }
+
+    .hero h1 {
+      font-family: var(--font-display);
+      font-size: clamp(40px, 5vw, 64px);
+      font-weight: 400;
+      color: var(--brown-dark);
+      line-height: 1.15;
+      margin-bottom: 24px;
+    }
+
+    .hero h1 em { font-style: italic; color: var(--rosa); }
+
+    .hero-desc {
+      font-size: 15px;
+      color: var(--brown-mid);
+      line-height: 1.8;
+      margin-bottom: 36px;
+      max-width: 400px;
+    }
+
+    .hero-actions { display: flex; gap: 16px; align-items: center; flex-wrap: wrap; }
+
+    .btn-primary {
+      display: inline-block;
+      background: var(--rosa);
+      color: var(--white);
+      font-size: 12px;
+      letter-spacing: 0.1em;
+      text-transform: uppercase;
+      padding: 14px 32px;
+      border-radius: 2px;
+      text-decoration: none;
+      transition: background 0.2s;
+    }
+
+    .btn-primary:hover { background: var(--rosa-dark); }
+
+    .btn-ghost {
+      font-size: 13px;
+      color: var(--brown-mid);
+      text-decoration: none;
+      border-bottom: 0.5px solid var(--rosa-border);
+      padding-bottom: 2px;
+      transition: color 0.2s, border-color 0.2s;
+    }
+
+    .btn-ghost:hover { color: var(--rosa); border-color: var(--rosa); }
+
+    .hero-visual {
+      background: var(--rosa-mid);
+      border-radius: 4px;
+      height: 480px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      position: relative;
+      overflow: hidden;
+    }
+
+    .hero-visual-label { font-size: 12px; color: var(--brown-faint); letter-spacing: 0.1em; }
+
+    .hero-badge {
+      position: absolute;
+      bottom: 28px;
+      left: 28px;
+      background: var(--white);
+      border: 0.5px solid var(--rosa-border);
+      border-radius: 4px;
+      padding: 12px 16px;
+    }
+
+    .hero-badge-label { font-size: 10px; color: var(--brown-light); letter-spacing: 0.1em; text-transform: uppercase; }
+    .hero-badge-value { font-family: var(--font-display); font-size: 18px; color: var(--brown-dark); }
+
+    /* ── SEZIONE ── */
+    .section-eyebrow {
+      font-size: 11px;
+      letter-spacing: 0.2em;
+      text-transform: uppercase;
+      color: var(--rosa);
+      margin-bottom: 10px;
+    }
+
+    .section-title {
+      font-family: var(--font-display);
+      font-size: clamp(28px, 3vw, 40px);
+      font-weight: 400;
+      color: var(--brown-dark);
+      line-height: 1.2;
+      margin-bottom: 16px;
+    }
+
+    .section-intro {
+      font-size: 14px;
+      color: var(--brown-light);
+      max-width: 520px;
+      line-height: 1.8;
+    }
+
+    .divider { width: 40px; height: 1px; background: var(--rosa); margin: 20px 0; }
+
+    /* ── CHI SONO ── */
+    #chi-sono {
+      padding: 96px 48px;
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 80px;
+      align-items: center;
+    }
+
+    .chi-sono-img {
+      background: var(--rosa-mid);
+      border-radius: 4px;
+      height: 420px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+
+    .chi-sono-img span { font-size: 12px; color: var(--brown-faint); letter-spacing: 0.1em; }
+
+    .chi-sono-text p {
+      font-size: 14px;
+      color: var(--brown-mid);
+      line-height: 1.9;
+      margin-bottom: 16px;
+    }
+
+    .chi-sono-pills { display: flex; gap: 8px; flex-wrap: wrap; margin-top: 24px; }
+
+    .pill {
+      font-size: 11px;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      color: var(--rosa);
+      background: var(--rosa-nude);
+      border: 0.5px solid var(--rosa-border);
+      border-radius: 20px;
+      padding: 5px 14px;
+    }
+
+    /* ── SERVIZI ── */
+    #servizi { background: var(--rosa-nude); padding: 96px 48px; }
+
+    .servizi-header {
+      display: flex;
+      justify-content: space-between;
+      align-items: flex-end;
+      margin-bottom: 48px;
+      gap: 32px;
+    }
+
+    .servizi-grid { display: grid; grid-template-columns: repeat(2, 1fr); gap: 20px; }
+
+    .servizio-card {
+      background: var(--white);
+      border: 0.5px solid var(--rosa-border);
+      border-radius: 8px;
+      padding: 28px;
+      transition: border-color 0.2s, transform 0.2s;
+    }
+
+    .servizio-card:hover { border-color: var(--rosa); transform: translateY(-2px); }
+
+    .servizio-num {
+      font-family: var(--font-display);
+      font-size: 36px;
+      font-weight: 400;
+      color: var(--rosa-mid);
+      margin-bottom: 16px;
+      line-height: 1;
+    }
+
+    .servizio-card h3 {
+      font-family: var(--font-display);
+      font-size: 22px;
+      font-weight: 500;
+      color: var(--brown-dark);
+      margin-bottom: 10px;
+    }
+
+    .servizio-card p { font-size: 13px; color: var(--brown-mid); line-height: 1.7; margin-bottom: 20px; }
+
+    .servizio-footer {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      border-top: 0.5px solid var(--rosa-border);
+      padding-top: 16px;
+    }
+
+    .servizio-price { font-size: 13px; color: var(--rosa); font-weight: 500; }
+
+    .servizio-link {
+      font-size: 12px;
+      color: var(--brown-light);
+      text-decoration: none;
+      letter-spacing: 0.06em;
+      transition: color 0.2s;
+    }
+
+    .servizio-link:hover { color: var(--rosa); }
+
+    /* ── PORTFOLIO ── */
+    #portfolio { padding: 96px 48px; }
+
+    .portfolio-header { margin-bottom: 48px; }
+
+    .portfolio-grid { display: grid; grid-template-columns: repeat(2, 1fr); gap: 20px; }
+
+    .portfolio-card {
+      border: 0.5px solid var(--rosa-border);
+      border-radius: 8px;
+      overflow: hidden;
+      text-decoration: none;
+      display: block;
+      transition: border-color 0.2s, transform 0.2s;
+    }
+
+    .portfolio-card:hover { border-color: var(--rosa); transform: translateY(-2px); }
+
+    .portfolio-img {
+      height: 180px;
+      display: flex;
+      align-items: flex-end;
+      padding: 16px;
+    }
+
+    .portfolio-img-label {
+      font-size: 11px;
+      letter-spacing: 0.12em;
+      text-transform: uppercase;
+      color: var(--brown-faint);
+      background: var(--white);
+      border: 0.5px solid var(--rosa-border);
+      border-radius: 3px;
+      padding: 4px 10px;
+    }
+
+    .portfolio-body { padding: 20px 22px 24px; }
+
+    .portfolio-tag {
+      font-size: 10px;
+      letter-spacing: 0.12em;
+      text-transform: uppercase;
+      color: var(--rosa);
+      margin-bottom: 6px;
+    }
+
+    .portfolio-body h4 {
+      font-family: var(--font-display);
+      font-size: 20px;
+      font-weight: 500;
+      color: var(--brown-dark);
+      margin-bottom: 6px;
+      line-height: 1.2;
+    }
+
+    .portfolio-body p { font-size: 13px; color: var(--brown-mid); line-height: 1.6; }
+
+    /* ── CONTATTI ── */
+    #contatti {
+      background: var(--rosa-nude);
+      padding: 96px 48px;
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 80px;
+      align-items: start;
+    }
+
+    .contatti-left p { font-size: 14px; color: var(--brown-mid); line-height: 1.8; margin-bottom: 32px; }
+
+    .contatti-links { display: flex; flex-direction: column; gap: 12px; }
+
+    .contatti-link {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      font-size: 13px;
+      color: var(--brown-mid);
+      text-decoration: none;
+      padding: 12px 16px;
+      background: var(--white);
+      border: 0.5px solid var(--rosa-border);
+      border-radius: 6px;
+      transition: border-color 0.2s, color 0.2s;
+    }
+
+    .contatti-link:hover { border-color: var(--rosa); color: var(--rosa); }
+    .contatti-link svg { width: 16px; height: 16px; stroke: currentColor; fill: none; flex-shrink: 0; }
+
+    .contatti-form { display: flex; flex-direction: column; gap: 14px; }
+
+    .contatti-form label {
+      font-size: 11px;
+      letter-spacing: 0.1em;
+      text-transform: uppercase;
+      color: var(--brown-light);
+      margin-bottom: 4px;
+      display: block;
+    }
+
+    .contatti-form input,
+    .contatti-form textarea,
+    .contatti-form select {
+      width: 100%;
+      padding: 11px 14px;
+      border: 0.5px solid var(--rosa-border);
+      border-radius: 4px;
+      font-family: var(--font-body);
+      font-size: 14px;
+      color: var(--brown-dark);
+      background: var(--white);
+      outline: none;
+      transition: border-color 0.2s;
+    }
+
+    .contatti-form input:focus,
+    .contatti-form textarea:focus { border-color: var(--rosa); }
+
+    .contatti-form textarea { resize: vertical; min-height: 110px; }
+
+    .form-submit {
+      background: var(--rosa);
+      color: var(--white);
+      border: none;
+      padding: 13px 28px;
+      border-radius: 2px;
+      font-family: var(--font-body);
+      font-size: 12px;
+      letter-spacing: 0.1em;
+      text-transform: uppercase;
+      cursor: pointer;
+      transition: background 0.2s;
+      align-self: flex-start;
+    }
+
+    .form-submit:hover { background: var(--rosa-dark); }
+
+    /* ── FOOTER ── */
+    footer {
+      border-top: 0.5px solid var(--rosa-border);
+      padding: 24px 48px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 12px;
+    }
+
+    footer span { font-size: 12px; color: var(--brown-faint); }
+    footer a { font-size: 12px; color: var(--brown-faint); text-decoration: none; }
+    footer a:hover { color: var(--rosa); }
+
+    /* ── RESPONSIVE ── */
+    @media (max-width: 768px) {
+      nav { padding: 16px 24px; }
+      .nav-links { display: none; }
+      .hero { grid-template-columns: 1fr; padding: 64px 24px 56px; min-height: auto; }
+      .hero-visual { height: 280px; }
+      #chi-sono, #contatti { grid-template-columns: 1fr; padding: 64px 24px; gap: 40px; }
+      .chi-sono-img { height: 260px; }
+      #servizi, #portfolio { padding: 64px 24px; }
+      .servizi-header { flex-direction: column; align-items: flex-start; }
+      .servizi-grid, .portfolio-grid { grid-template-columns: 1fr; }
+      footer { padding: 20px 24px; flex-direction: column; text-align: center; gap: 8px; }
+    }
+
+    @media (prefers-reduced-motion: no-preference) {
+      .fade-in { opacity: 0; transform: translateY(16px); transition: opacity 0.5s ease, transform 0.5s ease; }
+      .fade-in.visible { opacity: 1; transform: translateY(0); }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- NAV -->
+  <nav>
+    <a href="#" class="nav-logo">
+      <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 130" role="img">
+        <title>Brand by Giulia</title>
+        <rect x="28" y="25" width="64" height="64" fill="none" stroke="#c4607a" stroke-width="1"/>
+        <text x="60" y="72" font-family="Georgia, serif" font-size="38" font-style="italic" font-weight="400" fill="#c4607a" text-anchor="middle">G</text>
+        <line x1="112" y1="22" x2="112" y2="92" stroke="#dbb8bf" stroke-width="0.5"/>
+        <line x1="140" y1="44" x2="162" y2="44" stroke="#c4607a" stroke-width="1"/>
+        <text x="203" y="48" font-family="Arial, sans-serif" font-size="9.5" font-weight="500" letter-spacing="4.5" fill="#3d1a22" text-anchor="middle" dominant-baseline="middle">BRAND BY</text>
+        <line x1="244" y1="44" x2="266" y2="44" stroke="#c4607a" stroke-width="1"/>
+        <text x="203" y="88" font-family="Georgia, serif" font-size="46" font-style="italic" font-weight="400" fill="#3d1a22" text-anchor="middle">Giulia</text>
+        <text x="203" y="108" font-family="Arial, sans-serif" font-size="8" letter-spacing="4" fill="#b08090" text-anchor="middle">BRAND &amp; COMMUNICATIONS</text>
+      </svg>
+    </a>
+    <ul class="nav-links">
+      <li><a href="#chi-sono">Chi sono</a></li>
+      <li><a href="#servizi">Servizi</a></li>
+      <li><a href="#portfolio">Portfolio</a></li>
+      <li><a href="#contatti" class="nav-cta">Parliamo</a></li>
+    </ul>
+  </nav>
+
+  <!-- HERO -->
+  <section class="hero">
+    <div class="hero-left">
+      <p class="hero-eyebrow">Brand &amp; Communications Consultant</p>
+      <h1>Il tuo brand<br>merita una<br><em>voce autentica.</em></h1>
+      <p class="hero-desc">Strategia di brand, PR e comunicazione digitale per aziende e professionisti che vogliono distinguersi con identità e intenzione.</p>
+      <div class="hero-actions">
+        <a href="#contatti" class="btn-primary">Parliamo del tuo progetto</a>
+        <a href="#portfolio" class="btn-ghost">Guarda i lavori</a>
+      </div>
+    </div>
+    <div class="hero-visual">
+      <span class="hero-visual-label">Foto / immagine</span>
+      <div class="hero-badge">
+        <div class="hero-badge-label">Clienti seguiti</div>
+        <div class="hero-badge-value">Veneto · Italia · USA</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CHI SONO -->
+  <section id="chi-sono">
+    <div class="chi-sono-img fade-in"><span>Foto di Giulia</span></div>
+    <div class="chi-sono-text fade-in">
+      <p class="section-eyebrow">Chi sono</p>
+      <h2 class="section-title">Brand strategist con radici nel business di famiglia.</h2>
+      <div class="divider"></div>
+      <p>Sono Giulia, consulente indipendente con una laurea in Business Management all'Università Cattolica e anni di esperienza costruita sul campo — dalla trasformazione digitale di un'azienda di famiglia alle campagne internazionali per brand del lusso.</p>
+      <p>Lavoro con aziende e professionisti che vogliono costruire un brand solido, riconoscibile e capace di parlare davvero al proprio pubblico. Ogni progetto è un percorso su misura: ascolto prima, strategia poi.</p>
+      <div class="chi-sono-pills">
+        <span class="pill">Brand Strategy</span>
+        <span class="pill">PR &amp; Comunicazione</span>
+        <span class="pill">Digital Marketing</span>
+        <span class="pill">Go-to-market</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- SERVIZI -->
+  <section id="servizi">
+    <div class="servizi-header fade-in">
+      <div>
+        <p class="section-eyebrow">Cosa faccio</p>
+        <h2 class="section-title">Servizi</h2>
+      </div>
+      <p class="section-intro">Quattro percorsi pensati per accompagnarti in ogni fase della tua crescita. Ogni pacchetto è personalizzabile.</p>
+    </div>
+    <div class="servizi-grid">
+      <div class="servizio-card fade-in">
+        <div class="servizio-num">01</div>
+        <h3>Brand Audit</h3>
+        <p>Analisi completa del tuo posizionamento attuale: identità visiva, tono di voce, canali, percezione del pubblico. Un report chiaro con le priorità su cui agire.</p>
+        <div class="servizio-footer">          <a href="#contatti" class="servizio-link">Richiedi info →</a>
+        </div>
+      </div>
+      <div class="servizio-card fade-in">
+        <div class="servizio-num">02</div>
+        <h3>Rebranding Strategico</h3>
+        <p>Ridefinizione dell'identità del brand: strategia di posizionamento, naming, visual direction e linee guida per la comunicazione futura.</p>
+        <div class="servizio-footer">          <a href="#contatti" class="servizio-link">Richiedi info →</a>
+        </div>
+      </div>
+      <div class="servizio-card fade-in">
+        <div class="servizio-num">03</div>
+        <h3>Strategia PR + Lancio</h3>
+        <p>Piano di comunicazione e relazioni pubbliche per lanci di prodotto, aperture o nuovi mercati. Dalla media list alla gestione degli eventi.</p>
+        <div class="servizio-footer">          <a href="#contatti" class="servizio-link">Richiedi info →</a>
+        </div>
+      </div>
+      <div class="servizio-card fade-in">
+        <div class="servizio-num">04</div>
+        <h3>PR Istituzionale</h3>
+        <p>Gestione continuativa della reputazione e della presenza istituzionale: eventi, fiere di settore, comunicati e relazioni con stakeholder.</p>
+        <div class="servizio-footer">          <a href="#contatti" class="servizio-link">Richiedi info →</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- PORTFOLIO -->
+  <section id="portfolio">
+    <div class="portfolio-header fade-in">
+      <p class="section-eyebrow">Case studies</p>
+      <h2 class="section-title">Portfolio</h2>
+      <p class="section-intro">Progetti reali, risultati concreti. Ogni collaborazione nasce da una comprensione profonda del contesto.</p>
+    </div>
+    <div class="portfolio-grid">
+      <a href="#" class="portfolio-card fade-in">
+        <div class="portfolio-img" style="background:#f0d5da;">
+          <span class="portfolio-img-label">Cliente 01</span>
+        </div>
+        <div class="portfolio-body">
+          <div class="portfolio-tag">Brand &amp; Digital Transformation</div>
+          <h4>Trasformazione digitale — Distribuzione B2B</h4>
+          <p>Rebranding completo, sito web, social media strategy e presenza alle principali fiere di settore.</p>
+        </div>
+      </a>
+      <a href="#" class="portfolio-card fade-in">
+        <div class="portfolio-img" style="background:#f5e0e5;">
+          <span class="portfolio-img-label">Cliente 02</span>
+        </div>
+        <div class="portfolio-body">
+          <div class="portfolio-tag">Go-to-market Strategy · USA</div>
+          <h4>Go-to-market — Luxury Interior Design USA</h4>
+          <p>Pipeline commerciale, cold email sequence e materiali di vendita per il mercato americano.</p>
+        </div>
+      </a>
+      <a href="#" class="portfolio-card fade-in">
+        <div class="portfolio-img" style="background:#eed5db;">
+          <span class="portfolio-img-label">Cliente 03</span>
+        </div>
+        <div class="portfolio-body">
+          <div class="portfolio-tag">Brand Identity &amp; Web</div>
+          <h4>Brand identity — Fashion Designer</h4>
+          <p>Strategia di brand e sito web per una stilista emergente con focus sul mercato B2B.</p>
+        </div>
+      </a>
+      <a href="#" class="portfolio-card fade-in">
+        <div class="portfolio-img" style="background:#f2dde2;">
+          <span class="portfolio-img-label">Cliente 04</span>
+        </div>
+        <div class="portfolio-body">
+          <div class="portfolio-tag">Comunicazione Locale</div>
+          <h4>Comunicazione — Beauty Center</h4>
+          <p>Social media strategy e piano di comunicazione locale con crescita organica della community.</p>
+        </div>
+      </a>
+    </div>
+  </section>
+
+  <!-- CONTATTI -->
+  <section id="contatti">
+    <div class="contatti-left fade-in">
+      <p class="section-eyebrow">Iniziamo</p>
+      <h2 class="section-title">Parliamo del tuo progetto.</h2>
+      <div class="divider"></div>
+      <p>Hai un'idea da sviluppare, un brand da rilanciare o un lancio da pianificare? Scrivimi — rispondo entro 24 ore.</p>
+      <div class="contatti-links">
+        <a href="mailto:hello@brandbygiulia.it" class="contatti-link">
+          <svg viewBox="0 0 24 24" stroke-width="1.5"><path stroke-linecap="round" stroke-linejoin="round" d="M21.75 6.75v10.5a2.25 2.25 0 01-2.25 2.25h-15a2.25 2.25 0 01-2.25-2.25V6.75m19.5 0A2.25 2.25 0 0019.5 4.5h-15a2.25 2.25 0 00-2.25 2.25m19.5 0v.243a2.25 2.25 0 01-1.07 1.916l-7.5 4.615a2.25 2.25 0 01-2.36 0L3.32 8.91a2.25 2.25 0 01-1.07-1.916V6.75" /></svg>
+          hello@brandbygiulia.it
+        </a>
+        <a href="https://instagram.com/brandbygiulia" target="_blank" rel="noopener" class="contatti-link">
+          <svg viewBox="0 0 24 24" stroke-width="1.5"><rect x="2" y="2" width="20" height="20" rx="5" ry="5" stroke-linecap="round" stroke-linejoin="round"/><circle cx="12" cy="12" r="4" stroke-linecap="round" stroke-linejoin="round"/><circle cx="17.5" cy="6.5" r="0.5" fill="currentColor" stroke="none"/></svg>
+          @brandbygiulia
+        </a>
+        <a href="https://linkedin.com/in/giulia" target="_blank" rel="noopener" class="contatti-link">
+          <svg viewBox="0 0 24 24" stroke-width="1.5"><path stroke-linecap="round" stroke-linejoin="round" d="M16 8a6 6 0 016 6v7h-4v-7a2 2 0 00-2-2 2 2 0 00-2 2v7h-4v-7a6 6 0 016-6zM2 9h4v12H2z"/><circle cx="4" cy="4" r="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          LinkedIn
+        </a>
+      </div>
+    </div>
+    <div class="fade-in">
+      <div class="contatti-form">
+        <div>
+          <label for="nome">Nome</label>
+          <input type="text" id="nome" name="nome" placeholder="Il tuo nome" />
+        </div>
+        <div>
+          <label for="email">Email</label>
+          <input type="email" id="email" name="email" placeholder="nome@email.com" />
+        </div>
+        <div>
+          <label for="servizio">Servizio di interesse</label>
+          <select id="servizio" name="servizio">
+            <option value="">Seleziona...</option>
+            <option>Brand Audit</option>
+            <option>Rebranding Strategico</option>
+            <option>Strategia PR + Lancio</option>
+            <option>PR Istituzionale</option>
+            <option>Altro</option>
+          </select>
+        </div>
+        <div>
+          <label for="messaggio">Messaggio</label>
+          <textarea id="messaggio" name="messaggio" placeholder="Raccontami del tuo progetto..."></textarea>
+        </div>
+        <button type="button" class="form-submit">Invia messaggio</button>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer>
+    <span>© 2025 Brand by Giulia© 2025 Brand by Giulia</span>
+    <div style="display:flex; gap:24px;">
+      <a href="mailto:hello@brandbygiulia.it">hello@brandbygiulia.it</a>
+      <a href="#">brandbygiulia.it</a>
+      <a href="privacy.html">Privacy Policy</a>
+    </div>
+  </footer>
+
+  <script>
+    const observer = new IntersectionObserver((entries) => {
+      entries.forEach(e => { if (e.isIntersecting) e.target.classList.add('visible'); });
+    }, { threshold: 0.12 });
+    document.querySelectorAll('.fade-in').forEach(el => observer.observe(el));
+  </script>
+
+</body>
+</html>
